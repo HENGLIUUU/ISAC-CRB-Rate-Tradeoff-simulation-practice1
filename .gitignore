@@ -3,8 +3,8 @@ __pycache__/
 *.pyc
 *.pyo
 
-# 仿真结果图片和数据
-results/
+# 仿真结果数据（不包含 PNG，图片要放 README 里展示）
+results/*.npz
 
 # 论文 PDF
 *.pdf
