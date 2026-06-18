@@ -1,0 +1,19 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 仿真结果图片和数据
+results/
+
+# 论文 PDF
+*.pdf
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 个人笔记
+编写逻辑.txt
+SCA求解和迭代原理.txt
+python偷懒小招
